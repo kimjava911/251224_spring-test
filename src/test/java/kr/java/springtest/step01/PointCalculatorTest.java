@@ -1,4 +1,4 @@
-package kr.java.springtest;
+package kr.java.springtest.step01;
 
 import kr.java.springtest.util.PointCalculator;
 import org.junit.jupiter.api.BeforeEach;
