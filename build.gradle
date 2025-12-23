@@ -44,4 +44,7 @@ dependencies {
 
 tasks.named('test') {
     useJUnitPlatform()
+    // 3-2
+    // OpenJDK 64-bit Server VM warning ... 메시지 끄기 (실제 영향은 없음)
+    jvmArgs '-Xshare:off'
 }
