@@ -1,4 +1,4 @@
-package kr.java.springtest;
+package kr.java.springtest.step02;
 
 import kr.java.springtest.model.controller.MemberController;
 import kr.java.springtest.model.repository.MemberRepository;
@@ -10,6 +10,7 @@ import org.springframework.boot.test.context.SpringBootTest;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+// 2-1
 /**
  * Spring Context 로딩 테스트
  *
